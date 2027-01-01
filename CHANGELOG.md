@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.2
+
+### Changed
+
+- Requires `infrangible/m2-catalog-attribute-landing-page` 3.1, which supports Hyvä themes.
+
 ## 2.0.1
 
 ### Changed
